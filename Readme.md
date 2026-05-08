@@ -1,1 +1,4 @@
-## Update Menambahkan tampilan modern dan validasi upload foto.
+## Fitur
+- CRUD Data Buku
+- Upload Foto
+- Validasi JavaScript
