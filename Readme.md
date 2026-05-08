@@ -1,1 +1,1 @@
-Update README
+## Update Menambahkan tampilan modern dan validasi upload foto.
